@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+}
+
+:root {
+  --max-width: 72rem; /* 1152px */
+  --container-padding: 1rem;
+  --brand-emerald: 86 220 174;
+  --bg-surface: 14 17 23;
+}
+
+/* Small helper to improve touch targets and focus visibility */
+.tap-target {
+  padding: 0.625rem 0.75rem; /* 10px 12px */
+}
+
+.focus-ring:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(var(--brand-emerald), 0.12);
+  border-radius: 0.5rem;
+}
+
+
